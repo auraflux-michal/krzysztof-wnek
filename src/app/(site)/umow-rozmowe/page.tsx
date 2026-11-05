@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { client } from '@/sanity/client'
 import ZencalCalendar from '@/components/ZencalCalendar'
+import FbViewContent from '@/components/FbViewContent'
 
 export async function generateMetadata(): Promise<Metadata> {
   const seo = await client.fetch<{ seoTitle?: string; seoDescription?: string; ogDescription?: string } | null>(
@@ -58,6 +59,7 @@ export default async function UmowRozmowePage() {
 
   return (
     <div className="umow-page-bg">
+      <FbViewContent />
       <div className="umow-split">
 
         {/* LEFT TOP — heading + desc */}
