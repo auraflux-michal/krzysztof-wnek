@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Inter:wght@300;400;500;600&amp;family=Manrope:wght@400;500;600&amp;display=swap">
-<link rel="stylesheet" href="/sesja/sesja.css?v=2">
+<link rel="stylesheet" href="/sesja/sesja.css?v=3">
 <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-NDPQLH6Z');</script>
 <!-- Google Analytics -->
@@ -54,7 +54,7 @@
         <h1 class="v3-h1">Dowozisz kolejny cel. <span class="it">Napięcie</span> zostaje.</h1>
       </div>
       <div class="v3-hero-v">
-        <div class="v3-video is-off" id="vsl" data-src="">
+        <div class="v3-video" id="vsl" data-src="" data-vimeo-fallback="1213568679">
           <img src="/krzysztof-wnek.jpg" alt="Krzysztof Wnęk">
           <div class="v3-shade"></div>
           <button type="button" class="v3-play" aria-label="Odtwórz nagranie"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"></path></svg></button>
@@ -312,16 +312,15 @@
   build();
 
   /* hero VSL: plays only once a video file is set in data-src */
-  var vsl=document.getElementById('vsl'), src=vsl.getAttribute('data-src');
-  if(src){
-    vsl.classList.remove('is-off');
-    vsl.querySelector('.v3-play').addEventListener('click',function(){
+  var vsl=document.getElementById('vsl'), src=vsl.getAttribute('data-src'), fb=vsl.getAttribute('data-vimeo-fallback');
+  vsl.querySelector('.v3-play').addEventListener('click',function(){
+    try{ fbq('trackCustom','VSLPlay'); }catch(e){}
+    if(src){
       var v=document.createElement('video');
       v.src=src; v.controls=true; v.playsInline=true; v.setAttribute('playsinline','');
       vsl.appendChild(v); v.play().catch(function(){});
-      try{ fbq('trackCustom','VSLPlay'); }catch(e){}
-    });
-  }
+    } else if(fb){ openVideo(fb); }
+  });
 
   /* FAQ accordion: one open at a time */
   var items=document.querySelectorAll('.faq-item');

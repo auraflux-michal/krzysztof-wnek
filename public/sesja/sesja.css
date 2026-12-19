@@ -1995,3 +1995,14 @@ h3.faq-q { font-size: clamp(18px, 1.8vw, 24px); }
 .lp-foot{background:var(--ink);color:rgba(255,255,255,.55);font-size:13px;border-top:1px solid var(--rule-dark);padding:28px 0 calc(28px + env(safe-area-inset-bottom,0px))}
 .lp-foot-inner{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media(max-width:900px){.lp-foot{padding-bottom:96px}}
+
+/* ===== UI audit: one orange, type scale, labels ===== */
+.v3 .testi-card-name,.v3 .testi-arrow:hover{color:var(--accent-deep)}
+.v3 .testi-arrow:hover{border-color:var(--accent-deep)}
+.v3 .testi-dot.active{background:var(--accent-deep)}
+/* type scale: lead 18 / body 16 / card 15 / small 14 / label 12 */
+.v3 .v3-lead,.v3 .v3-intro>p{font-size:18px;line-height:1.6}
+@media(max-width:900px){.v3 .v3-lead,.v3 .v3-intro>p,.v3 .v3-sub{font-size:16px}}
+.v3 .v3-trust figcaption{font-size:12px;letter-spacing:.14em}
+.v3 p,.v3 .faq-a,.v3 .about-bio,.v3 .testi-card-quote,.v3 blockquote{text-wrap:pretty}
+.v3 .v3-sabo-card .nm,.v3 .v3-steps .t,.v3 .faq-q{text-wrap:balance}
