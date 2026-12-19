@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Inter:wght@300;400;500;600&amp;family=Manrope:wght@400;500;600&amp;display=swap">
-<link rel="stylesheet" href="/sesja/sesja.css?v=4">
+<link rel="stylesheet" href="/sesja/sesja.css?v=5">
 <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-NDPQLH6Z');</script>
 <!-- Google Analytics -->
@@ -36,17 +36,28 @@
 <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1612168210404296&amp;ev=PageView&amp;noscript=1" alt=""></noscript>
 <div class="v3" style="position: relative">
 
-<header class="v3-top">
-  <div class="v3-wrap">
-    <div class="nav-brand">
-      <div class="mono-kw">KW</div>
-      <div class="nav-brand-name">Krzysztof Wnęk</div>
+<nav class="nav" id="nav" aria-label="Sekcje strony">
+  <div class="nav-inner">
+    <a class="nav-brand" href="#top"><div class="mono-kw">KW</div><div class="nav-brand-name">Krzysztof Wnęk</div></a>
+    <div class="nav-links"><a href="#czy-to-o-tobie">Czy to o Tobie</a><a href="#sabotazysci">Sabotażyści</a><a href="#kim-jestem">Kim jestem</a><a href="#opinie">Opinie</a><a href="#faq">FAQ</a></div>
+    <div class="nav-cta-wrap">
+      <a href="#kalendarz" class="btn btn-teal" style="padding: 12px 20px">Wybierz termin rozmowy <span class="arrow">→</span></a>
+      <button type="button" class="nav-burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="navm"><span></span></button>
     </div>
-    <div class="v3-top-note">Sesja 1&nbsp;na&nbsp;1 · bezpłatnie</div>
   </div>
-</header>
+</nav>
+<div class="nav-mobile" id="navm">
+  <div class="nav-mobile-inner">
+    <div class="nav-mobile-top">
+      <a class="nav-brand" href="#top" style="display:flex;align-items:center;gap:14px"><div class="mono-kw">KW</div><div class="nav-brand-name">Krzysztof Wnęk</div></a>
+      <button type="button" class="nav-mobile-close" id="navm-close" aria-label="Zamknij menu"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 2l12 12M14 2L2 14" stroke-linecap="round"></path></svg></button>
+    </div>
+    <nav class="nav-mobile-links" aria-label="Sekcje strony"><a href="#czy-to-o-tobie">Czy to o Tobie</a><a href="#sabotazysci">Sabotażyści</a><a href="#kim-jestem">Kim jestem</a><a href="#opinie">Opinie</a><a href="#faq">FAQ</a></nav>
+    <div class="nav-mobile-cta"><a href="#kalendarz" class="btn btn-teal">Wybierz termin rozmowy <span class="arrow">→</span></a></div>
+  </div>
+</div>
 
-<section class="v3-hero">
+<section class="v3-hero" id="top">
   <div class="v3-wrap">
     <div class="v3-hero-grid">
       <div class="v3-hero-a">
@@ -54,7 +65,7 @@
         <h1 class="v3-h1">Dowozisz kolejny cel. <span class="it">Napięcie</span> zostaje.</h1>
       </div>
       <div class="v3-hero-v">
-        <div class="v3-video" id="vsl" data-src="" data-vimeo-fallback="1213568679">
+        <div class="v3-video" id="vsl" data-src="" data-vsl-vimeo="1256762447">
           <img src="/krzysztof-wnek.jpg" alt="Krzysztof Wnęk">
           <div class="v3-shade"></div>
           <button type="button" class="v3-play" aria-label="Odtwórz nagranie"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"></path></svg></button>
@@ -75,7 +86,7 @@
   </div>
 </section>
 
-<section class="v3-sec">
+<section class="v3-sec" id="czy-to-o-tobie">
   <div class="v3-wrap">
     <div class="v3-know">
       <div>
@@ -97,7 +108,7 @@
   </div>
 </section>
 
-<section class="v3-sec v3-dark">
+<section class="v3-sec v3-dark" id="sabotazysci">
   <div class="v3-wrap">
     <div class="v3-intro">
       <div>
@@ -117,7 +128,7 @@
   </div>
 </section>
 
-<section class="v3-sec">
+<section class="v3-sec" id="kim-jestem">
   <div class="v3-wrap">
     <div class="about-grid">
       <div class="about-portrait" role="img" aria-label="Portret: Krzysztof Wnęk"></div>
@@ -137,7 +148,7 @@
   </div>
 </section>
 
-<section class="v3-sec v3-dark">
+<section class="v3-sec v3-dark" id="opinie">
   <div class="v3-wrap">
     <p class="v3-kicker">Nagrania uczestników</p>
     <h2 class="v3-h2">Posłuchaj, co mówią <span class="it">po programie</span></h2>
@@ -178,7 +189,7 @@
   </div>
 </section>
 
-<section class="v3-sec">
+<section class="v3-sec" id="faq">
   <div class="v3-wrap">
     <div class="v3-faq">
       <div>
@@ -291,15 +302,32 @@
   build();
 
   /* hero VSL: plays only once a video file is set in data-src */
-  var vsl=document.getElementById('vsl'), src=vsl.getAttribute('data-src'), fb=vsl.getAttribute('data-vimeo-fallback');
+  var vsl=document.getElementById('vsl'), src=vsl.getAttribute('data-src'), vid=vsl.getAttribute('data-vsl-vimeo');
   vsl.querySelector('.v3-play').addEventListener('click',function(){
     try{ fbq('trackCustom','VSLPlay'); }catch(e){}
+    try{ gtag('event','vsl_play'); }catch(e){}
     if(src){
       var v=document.createElement('video');
       v.src=src; v.controls=true; v.playsInline=true; v.setAttribute('playsinline','');
       vsl.appendChild(v); v.play().catch(function(){});
-    } else if(fb){ openVideo(fb); }
+    } else if(vid){
+      var f=document.createElement('iframe');
+      f.src='https://player.vimeo.com/video/'+vid+'?autoplay=1&title=0&byline=0&portrait=0&playsinline=1';
+      f.allow='autoplay; fullscreen; picture-in-picture'; f.setAttribute('allowfullscreen',''); f.title='Nagranie: Krzysztof Wnęk';
+      vsl.appendChild(f); vsl.classList.add('is-playing');
+    }
   });
+
+  /* anchor menu: solid on scroll, burger on mobile */
+  var nav=document.getElementById('nav'), navm=document.getElementById('navm'), burger=document.getElementById('burger');
+  function onScroll(){ nav.classList.toggle('scrolled', window.scrollY>40); }
+  window.addEventListener('scroll',onScroll,{passive:true}); onScroll();
+  function openM(){ navm.classList.add('open'); document.body.style.overflow='hidden'; burger.setAttribute('aria-expanded','true'); }
+  function closeM(){ navm.classList.remove('open'); document.body.style.overflow=''; burger.setAttribute('aria-expanded','false'); }
+  burger.addEventListener('click',openM);
+  document.getElementById('navm-close').addEventListener('click',closeM);
+  navm.addEventListener('click',function(e){ if(e.target.closest('a')) closeM(); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&navm.classList.contains('open')) closeM(); });
 
   /* FAQ accordion: one open at a time */
   var items=document.querySelectorAll('.faq-item');
