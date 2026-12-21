@@ -2057,3 +2057,9 @@ html{scroll-behavior:smooth}
 @media(min-width:901px){.v3-hero{padding:56px 0}}
 @media(max-width:900px){.v3-hero{padding-top:40px}.v3 .v3-h1-long{margin-bottom:0}}
 .v3 .about-body .eyebrow{margin-bottom:22px}
+
+/* hero back to H1 + lead; about gets its H2 */
+.v3 .v3-hero-a .v3-sub{margin:28px 0 36px}
+@media(max-width:900px){.v3 .v3-hero-a .v3-sub{margin:18px 0 0}}
+.v3 .about-body .eyebrow{margin-bottom:0}
+.v3 .about-body .v3-h2{margin:16px 0 28px}
