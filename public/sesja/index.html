@@ -305,8 +305,21 @@
     var io2=new IntersectionObserver(function(es){ es.forEach(function(e){ calIn=e.isIntersecting; }); upd(); }); io2.observe(cal);
   }
 
-  /* booking CTA clicks */
-  document.addEventListener('click',function(e){ if(e.target.closest('a[href="#termin"]')){ try{ fbq('trackCustom','CTAClick'); }catch(err){} } });
+  /* booking CTA clicks: go straight to the calendar box and re-align once
+     late-loading content (embed, fonts, images) has settled */
+  var termin=document.getElementById('termin');
+  function toCal(smooth){
+    var y=termin.getBoundingClientRect().top+window.pageYOffset-16;
+    window.scrollTo({top:y,behavior:smooth?'smooth':'auto'});
+  }
+  document.addEventListener('click',function(e){
+    if(!e.target.closest('a[href="#termin"]')) return;
+    e.preventDefault();
+    try{ fbq('trackCustom','CTAClick'); }catch(err){}
+    toCal(true);
+    [900,1800].forEach(function(t){ setTimeout(function(){ if(Math.abs(termin.getBoundingClientRect().top-16)>24) toCal(false); },t); });
+    if(history.replaceState) history.replaceState(null,'','#termin');
+  });
 })();
 </script>
 <script src="https://player.vimeo.com/api/player.js"></script>
