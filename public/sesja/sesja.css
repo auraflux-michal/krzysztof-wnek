@@ -2094,3 +2094,14 @@ html{scroll-behavior:smooth}
   .v3 .v3-vsl-note{margin-top:16px}
   .v3 .v3-vsl-note p{font-size:17px}
 }
+
+/* round 5: no note, big video, text fills its column */
+@media(min-width:901px){
+  .v3 .v3-hero{padding:48px 0}
+  .v3 .v3-hero-grid{grid-template-columns:minmax(0,1fr) auto;column-gap:clamp(56px,6vw,104px)}
+  .v3 .v3-hero-v{justify-self:end;display:block;width:auto}
+  .v3 .v3-video{height:min(780px,calc(100svh - 96px))}
+  .v3 .v3-hero-a .v3-h1{font-size:clamp(56px,5.6vw,88px)}
+  .v3 .v3-hero-ben{max-width:600px}
+  .v3 .v3-hero-ben li{font-size:18px}
+}
