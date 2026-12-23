@@ -2070,7 +2070,6 @@ html{scroll-behavior:smooth}
 .v3 .v3-hero-ben .n{font-family:var(--display);font-style:italic;font-size:22px;line-height:1;color:var(--accent-deep)}
 .v3 .v3-hero-c .v3-sub{margin:24px 0 0;font-size:16px;line-height:1.6;color:rgba(255,255,255,.7);max-width:520px}
 @media(min-width:901px){
-  .v3 .v3-hero-grid{grid-template-columns:minmax(0,600px) auto;justify-content:center;column-gap:clamp(48px,5vw,80px)}
   .v3 .v3-hero-a{padding-bottom:32px}
 }
 @media(max-width:900px){
@@ -2079,3 +2078,19 @@ html{scroll-behavior:smooth}
   .v3 .v3-hero-c .v3-sub{margin-top:20px}
 }
 .v3 .v3-hero-ben li{text-wrap:pretty}
+
+/* round 4: full-width hero again, video centred in its column, speaker note under it */
+.v3 .v3-vsl-note{margin-top:20px;max-width:100%}
+.v3 .v3-vsl-note p{margin:0;font-family:var(--display);font-style:italic;font-size:19px;line-height:1.45;color:rgba(255,255,255,.82);text-wrap:pretty}
+.v3 .v3-vsl-note .sig{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;margin-top:12px;font-size:13px;letter-spacing:.04em}
+.v3 .v3-vsl-note .sig .nm{color:#fff;font-weight:500}
+.v3 .v3-vsl-note .sig .rl{color:rgba(255,255,255,.6)}
+.v3 .v3-vsl-note .sig .nm::before{content:"";display:inline-block;width:24px;height:1px;background:var(--accent-deep);vertical-align:middle;margin-right:10px}
+@media(min-width:901px){
+  .v3 .v3-hero-v{justify-self:start;display:flex;flex-direction:column;width:min-content}
+  .v3 .v3-video{height:min(600px,calc(100svh - 300px))}
+}
+@media(max-width:900px){
+  .v3 .v3-vsl-note{margin-top:16px}
+  .v3 .v3-vsl-note p{font-size:17px}
+}
