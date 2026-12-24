@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Termin zarezerwowany | Krzysztof Wnęk</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="/favicon.ico">
+<script>
+/* ZenCal can open this page inside its own iframe after a booking.
+   Then move the whole tab here and stop: tracking runs once, in the top window. */
+var IN_FRAME = false;
+try { IN_FRAME = window.top !== window.self; } catch (e) { IN_FRAME = true; }
+if (IN_FRAME) { try { window.top.location.href = location.href; } catch (e) {} }
+
+/* One lead per browser session, so a refresh does not count twice. */
+var LEAD_NEW = false;
+if (!IN_FRAME) {
+  try { LEAD_NEW = !sessionStorage.getItem('kw_lead'); sessionStorage.setItem('kw_lead', '1'); }
+  catch (e) { LEAD_NEW = true; }
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&amp;family=Inter:wght@400;500&amp;display=swap">
+<link rel="stylesheet" href="/sesja/sesja.css?v=12">
+<!-- Google Tag Manager -->
+<script>if(!IN_FRAME){(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-NDPQLH6Z');}</script>
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B57C44R234"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+if(!IN_FRAME){
+  gtag('js',new Date()); gtag('config','G-B57C44R234');
+  /* GA4: recommended lead event; mark it as a key event in GA4 */
+  if(LEAD_NEW) gtag('event','generate_lead',{lead_source:'sesja',method:'zencal'});
+  /* GTM: same signal for any tag added later in GTM */
+  if(LEAD_NEW) dataLayer.push({event:'booking_confirmed',lead_source:'sesja'});
+}
+</script>
+<!-- Microsoft Clarity -->
+<script>if(!IN_FRAME){(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,"clarity","script","xtirek29dy");
+  /* Clarity: custom event + tag, so recordings ending in a booking can be filtered */
+  if(LEAD_NEW){ clarity('event','booking_confirmed'); clarity('set','lead','yes'); clarity('upgrade','booking'); }
+}</script>
+<!-- Meta Pixel -->
+<script>if(!IN_FRAME){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init','1612168210404296'); fbq('track','PageView');
+  /* Meta: standard events the campaign can optimise for */
+  if(LEAD_NEW){ fbq('track','Lead',{content_name:'Sesja diagnozujaca 30 min'}); fbq('track','Schedule'); }
+}</script>
+<style>
+.ty{min-height:100svh;display:flex;align-items:center;background:var(--ink);color:#fff;padding:56px 0}
+.ty .v3-wrap{max-width:720px}
+.ty .v3-h1{margin:18px 0 24px}
+.ty ol{list-style:none;margin:32px 0 0;padding:0;display:grid;gap:14px}
+.ty li{display:grid;grid-template-columns:32px minmax(0,1fr);gap:10px;align-items:baseline;font-size:17px;line-height:1.55;color:rgba(255,255,255,.88)}
+.ty li .n{font-family:var(--display);font-style:italic;font-size:22px;color:var(--accent-deep)}
+.ty .back{display:inline-block;margin-top:40px;color:rgba(255,255,255,.7);font-size:15px}
+</style>
+</head>
+<body>
+<div class="v3">
+<section class="ty">
+  <div class="v3-wrap">
+    <p class="v3-kicker">Termin zarezerwowany</p>
+    <h1 class="v3-h1">Dziękuję. <span class="it">Do usłyszenia.</span></h1>
+    <p class="v3-lead">Twoja bezpłatna sesja diagnozująca jest w&nbsp;kalendarzu. Potwierdzenie i&nbsp;szczegóły spotkania znajdziesz w&nbsp;mailu.</p>
+    <ol>
+      <li><span class="n">I</span>Sprawdź skrzynkę, także zakładkę „Oferty” i&nbsp;spam.</li>
+      <li><span class="n">II</span>Dodaj spotkanie do swojego kalendarza.</li>
+      <li><span class="n">III</span>Zarezerwuj 30 minut w&nbsp;spokojnym miejscu, gdzie nikt nie będzie przeszkadzał.</li>
+    </ol>
+    <a class="back" href="https://www.krzysztofwnek.pl/">← krzysztofwnek.pl</a>
+  </div>
+</section>
+</div>
+</body>
+</html>

@@ -276,7 +276,7 @@
   window.addEventListener('load',function(){
     if(!window.Vimeo) return;
     var pl=new Vimeo.Player(document.getElementById('vsl-frame')), sent=false;
-    pl.on('play',function(){ if(sent) return; sent=true; try{ fbq('trackCustom','VSLPlay'); }catch(e){} try{ gtag('event','vsl_play'); }catch(e){} });
+    pl.on('play',function(){ if(sent) return; sent=true; try{ fbq('trackCustom','VSLPlay'); }catch(e){} try{ gtag('event','vsl_play'); }catch(e){} try{ clarity('event','vsl_play'); }catch(e){} });
   });
 
 
@@ -313,6 +313,8 @@
     if(!e.target.closest('a[href="#termin"]')) return;
     e.preventDefault();
     try{ fbq('trackCustom','CTAClick'); }catch(err){}
+    try{ gtag('event','cta_click',{cta_location:(e.target.closest('section,.v3-sticky')||{}).id||'sticky'}); }catch(err){}
+    try{ clarity('event','cta_click'); }catch(err){}
     toCal(true);
     [900,1800].forEach(function(t){ setTimeout(function(){ if(Math.abs(termin.getBoundingClientRect().top-16)>24) toCal(false); },t); });
     if(history.replaceState) history.replaceState(null,'','#termin');
