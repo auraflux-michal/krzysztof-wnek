@@ -23,14 +23,12 @@ export default function ZencalCalendar() {
       data-type="u"
       data-owner="krzysztofwnek"
       data-slug="30-minutowa-diagnoza"
-      data-primary="#191919"
-      data-secondary="#7a7979"
-      data-avatar="https://meetendly.fra1.digitaloceanspaces.com/profile-images/5rAWKjzuVDFQKdm562Ueh7FkLRhel9.jpg"
+      data-primary="#083E66"
+      data-secondary="#F7B897"
+      data-avatar="https://meetendly.fra1.digitaloceanspaces.com/profile-images/ERm0SjnSTMcmJD9y6SqlrgZfpNUtAPdc1d9ce4-5f29-4fec-bcf3-8d7af42d7154.jpg"
       data-lang="pl"
       data-ampm="0"
-      data-text-color="#ffffff"
-      data-content-bg="#ffffff"
-      data-content-text="#1a1a1a"
+      data-hide-details="1"
       className="zencal-embed"
     />
   )
