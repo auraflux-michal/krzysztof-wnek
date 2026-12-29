@@ -463,7 +463,7 @@ const pageUmowRozmowe = defineType({
   type: 'document',
   groups: [
     { name: 'hero', title: '🦸 Hero' },
-    { name: 'discovery', title: '🔍 Discovery' },
+    { name: 'discovery', title: '🔍 Sesja diagnozująca' },
     { name: 'contact', title: '📩 Kontakt' },
     seoGroup,
   ],
@@ -473,7 +473,7 @@ const pageUmowRozmowe = defineType({
     defineField({ name: 'heroDesc', title: 'Hero · opis', type: 'text', group: 'hero' }),
     defineField({
       name: 'discoveryCols',
-      title: 'Kolumny Discovery',
+      title: 'Kolumny: co dzieje się na sesji',
       type: 'array',
       group: 'discovery',
       of: [defineArrayMember({

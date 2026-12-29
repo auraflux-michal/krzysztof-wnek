@@ -75,7 +75,7 @@ const F = {
   testNote: '5 minut · bezpłatnie · wyniki na e-mail',
   testButtonText: 'Zrób bezpłatny test',
   ctaHeading: 'Zacznij od rozmowy.',
-  ctaButtonText: 'Umów rozmowę Discovery',
+  ctaButtonText: 'Umów sesję diagnozującą',
 } satisfies Required<PageData>
 
 const COURSE_SCHEMA = {

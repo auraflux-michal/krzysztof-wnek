@@ -28,7 +28,7 @@ export default function DziekujePage() {
         </p>
         <div className="reveal" data-delay="3">
           <Link href="/umow-rozmowe" className="btn btn-outline-light">
-            Umów bezpłatną rozmowę Discovery <span className="arrow">→</span>
+            Umów bezpłatną sesję diagnozującą <span className="arrow">→</span>
           </Link>
         </div>
         <p
