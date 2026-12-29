@@ -22,7 +22,7 @@ export default function ZencalCalendar() {
     <div
       data-type="u"
       data-owner="krzysztofwnek"
-      data-slug="konsultacja-pq"
+      data-slug="30-minutowa-diagnoza"
       data-primary="#191919"
       data-secondary="#7a7979"
       data-avatar="https://meetendly.fra1.digitaloceanspaces.com/profile-images/5rAWKjzuVDFQKdm562Ueh7FkLRhel9.jpg"
@@ -31,7 +31,6 @@ export default function ZencalCalendar() {
       data-text-color="#ffffff"
       data-content-bg="#ffffff"
       data-content-text="#1a1a1a"
-      data-topics-list="26788c95-1fde-4787-9402-746bd2a53dba"
       className="zencal-embed"
     />
   )

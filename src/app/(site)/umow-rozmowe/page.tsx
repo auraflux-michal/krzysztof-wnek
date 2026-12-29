@@ -8,14 +8,14 @@ export async function generateMetadata(): Promise<Metadata> {
     `*[_type == "pageUmowRozmowe"][0]{ seoTitle, seoDescription, ogDescription }`,
     {}, { next: { revalidate: 60 } }
   ).catch(() => null)
-  const title = seo?.seoTitle || 'Umów Rozmowę Discovery (30 min, Bezpłatnie)'
-  const desc  = seo?.seoDescription || 'Zarezerwuj bezpłatną 30-minutową rozmowę Discovery. To nie jest rozmowa sprzedażowa — to mapa Twojej sytuacji i blokaży. Bez zobowiązań.'
-  const ogDesc = seo?.ogDescription || seo?.seoDescription || 'Bezpłatna 30-minutowa rozmowa Discovery. Mapa Twojej sytuacji i blokaży. Zero zobowiązań.'
+  const title = seo?.seoTitle || 'Umów bezpłatną sesję diagnozującą (30 min)'
+  const desc  = seo?.seoDescription || 'Zarezerwuj bezpłatną 30-minutową sesję diagnozującą. Mapa Twojej sytuacji, blokad i sabotujących schematów myślowych. Zero zobowiązań.'
+  const ogDesc = seo?.ogDescription || seo?.seoDescription || 'Bezpłatna 30-minutowa sesja diagnozująca. Mapa Twojej sytuacji, blokad i sabotujących schematów myślowych. Zero zobowiązań.'
   return {
     title,
     description: desc,
     openGraph: {
-      title: seo?.seoTitle || 'Umów Rozmowę Discovery (30 min) | Krzysztof Wnęk',
+      title: seo?.seoTitle || 'Bezpłatna sesja diagnozująca (30 min) | Krzysztof Wnęk',
       description: ogDesc,
       url: '/umow-rozmowe',
       images: [{ url: '/krzysztof-wnek.jpg', width: 800, height: 1000, alt: 'Krzysztof Wnęk — umów rozmowę' }],
@@ -65,7 +65,7 @@ export default async function UmowRozmowePage() {
         {/* LEFT TOP — heading + desc */}
         <div className="umow-left-top">
           <div className="umow-col-l">
-            <div className="eyebrow on-dark reveal">Bezpłatna sesja Discovery</div>
+            <div className="eyebrow on-dark reveal">Bezpłatna sesja diagnozująca</div>
             <h1
               style={{ fontFamily: 'var(--display)', fontWeight: 500, fontSize: 'clamp(44px,5.5vw,80px)', lineHeight: 0.98, letterSpacing: '-0.02em', color: '#fff', margin: '24px 0 24px', textWrap: 'balance' } as React.CSSProperties}
               className="reveal"
@@ -87,7 +87,7 @@ export default async function UmowRozmowePage() {
         <div className="umow-right">
           <div className="umow-col-r">
             <div className="eyebrow">Wybierz termin</div>
-            <div className="umow-cal-title">Konsultacja Discovery · 30 min</div>
+            <div className="umow-cal-title">Sesja diagnozująca · 30 min</div>
             <ZencalCalendar />
             <p className="umow-cal-alt">
               Wolisz napisać?{' '}
