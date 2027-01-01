@@ -49,6 +49,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="pl" className={`${cormorant.variable} ${inter.variable} ${manrope.variable}`}>
       <body>
+        {/* Sentry: tylko błędy JavaScript. Opcje skryptu: Sentry > Settings > Loader Script. */}
+        <script async src="https://js-de.sentry-cdn.com/99eededd2d7a837a658389345a899a84.min.js" crossOrigin="anonymous" />
         <noscript>
           <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NDPQLH6Z" height="0" width="0" style={{ display: 'none', visibility: 'hidden' }} />
         </noscript>
